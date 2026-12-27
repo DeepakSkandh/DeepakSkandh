@@ -90,13 +90,11 @@
 <!-- LOG:START -->
 ```text
 $ git log --author="DeepakSkandh" --all --oneline -n 8
-  2026-11-28  star    end-4/dots-hyprland          starred
-  2026-11-28  push    greenlight                   main, active 2 days since 11-27
-  2026-11-27  star    karpathy/nn-zero-to-hero     starred
-  2026-11-27  star    rasbt/LLMs-from-scratch      starred
-  2026-11-26  star    mnfst/llm-gateway            starred
-  2026-11-26  star    mnfst/awesome-free-llm-apis  starred
-  2026-11-25  push    agentic-pdf-assitant         main
+  2026-11-28  star    end-4/dots-hyprland       starred
+  2026-11-28  push    greenlight                main, active 2 days since 11-27
+  2026-11-27  star    karpathy/nn-zero-to-hero  starred
+  2026-11-27  star    rasbt/LLMs-from-scratch   starred
+  2026-11-25  push    agentic-pdf-assitant      main
 ```
 <!-- LOG:END -->
 
