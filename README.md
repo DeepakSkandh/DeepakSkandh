@@ -90,8 +90,7 @@
 <!-- LOG:START -->
 ```text
 $ git log --author="DeepakSkandh" --all --oneline -n 8
-  2026-11-28  star    end-4/dots-hyprland  starred
-  2026-11-28  push    greenlight           main, active 2 days since 11-27
+  2026-11-28  push    greenlight  main, active 2 days since 11-27
 ```
 <!-- LOG:END -->
 
